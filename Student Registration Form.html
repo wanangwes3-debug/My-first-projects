@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        form {
+            width: 400px;
+            padding: 20px;
+            border: 2px solid black;
+            margin: 50px;
+            border-radius: 10px;
+            background-color: white;
+        }
+        h1{
+            color: red;
+        }
+        h2{
+            color: red;
+        
+        body{
+            background-color: white;
+        }
+         h1,h2 {
+            margin: 16px;
+            padding: 16px;
+         }
+        input, select{
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+        button {
+            width: 100%;
+            background-color: palevioletred;
+            color: red;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: red;
+        }
+        </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <div class="container">
+        <fieldset>
+    <h1>
+        Era92 Elevate
+    </h1>
+    <h2>
+        Student Registration
+    </h2>
+    <form>
+
+    
+        <label for="First Name">First Name</label>
+        <input type="text" id="name" style="width: 10cm;"<br>
+        <label for="lname">Last Name</label><br>
+        <input type="text" class="lname" style="width: 10cm;"<br>
+        <label for="email" class="email">Email</label><br></br>
+        <input type="email" id="email" name="email" style="width: 10cm;"><br>
+        <label for="password">password</label><br>
+        <input type="password" id="password" name="password" style="width: 10cm;"><br>
+        <label for="contact">contact number</label><br>
+        <input type="tel" id="contact" name="contact" style="width: 10cm;"><br>
+        <label for="course"Choose a course</label><br>
+        <select name="course" id="course" required
+        <option value="">--Select an Option--</option>
+              <option value="web design">Web Design</option>
+              <option value="graphics">Graphics</option>
+               <option value="studio practice">studio practice</option>
+               <option value="packaging">Packaging</option>
+              <button>register</button>
+        </fieldset>
+    </form> 
+</div>
+</body>
+</html>
